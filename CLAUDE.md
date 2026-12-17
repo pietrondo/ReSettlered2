@@ -41,8 +41,9 @@ The files linked there are the project memory carried between machines
 - Text the player sees goes into the tables of each language, never as a
   literal in the code: `patches/s2/lang_<code>.c` (UTF-8, through
   `lang()`), the launcher window's `runtime/launcher_<code>.c` (through
-  `tr()`), the overlay's in `runtime/overlay.c`
-  ([launcher.md](docs/launcher.md#languages)).
+  `tr()`), the overlay's in `runtime/overlay.c`, and the game's own texts
+  in Italian in `runtime/game_it.c` (UTF-8, encoded to code page 437 by
+  `dos.c`) ([launcher.md](docs/launcher.md#languages)).
 - Keep `docs/`, `README.md`, this file and `.claude/` up to date with
   every change, in the same commit as the change. A change is not done
   while they describe the old state.

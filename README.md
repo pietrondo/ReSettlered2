@@ -108,8 +108,9 @@
   it to the nightly or turns the check off.
 - It speaks German, English or Italian: your system's language, or the
   one you choose in the language window. ReSettlered II's pages in the
-  game follow it. The game's own texts are German or English, as your
-  copy has them.
+  game follow it. Italian also translates the game's own menus, messages,
+  campaign letters, help and credits; German and English keep the copy's
+  texts.
 
 ### Discord
 - While Discord runs, your status shows the main menu, or the kind of game

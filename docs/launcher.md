@@ -92,8 +92,9 @@ new file replaces the old one in `soundfonts/` only when complete
 3. else the game's own, German or English. A headless run skips step 2,
    so its screenshots are the same on every machine.
 
-The game's own texts stay in the language of the copy
-([patches.md](patches.md#keys)). A text a table lacks is shown in English.
+The game's own texts stay in the language of the copy, except Italian:
+`runtime/game_it.c` serves them in Italian ([patches.md](patches.md#keys)).
+A text a table lacks is shown in English.
 
 A new language takes these steps:
 
@@ -103,6 +104,8 @@ A new language takes these steps:
    `tables[]` of `tr()` (`launcher.c`), `tr_ov()` (`overlay.c`) and
    `lang()` (`patches/s2/lang.c`).
 3. Add its row to the table above.
+4. To translate the game's own files too, add its table to
+   `runtime/game_it.c` (Italian has one).
 
 `tools/check_texts.py` runs with `make`. It stops the build when a text
 takes other printf arguments than the English one, or when English does

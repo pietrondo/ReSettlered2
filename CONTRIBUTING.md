@@ -23,8 +23,9 @@ test and debug: [docs/development.md](docs/development.md).
 - Text the player sees goes into the tables of each language:
   `patches/s2/lang_<code>.c` (through `lang()`), the launcher's
   `runtime/launcher_<code>.c` (through `tr()`), the overlay's in
-  `runtime/overlay.c`. A translation or a new language:
-  [docs/launcher.md](docs/launcher.md#languages).
+  `runtime/overlay.c`, and the game's own texts in Italian in
+  `runtime/game_it.c` (UTF-8, served by `dos.c`). A translation or a new
+  language: [docs/launcher.md](docs/launcher.md#languages).
 - Gameplay changes are patches in `runtime/patchlist.h`, switchable,
   and off by default when they change how the game plays.
 - Tests never use your real data or Discord. Scripts that click

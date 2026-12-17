@@ -7,3 +7,4 @@
 - [Issue replies](feedback-issue-replies.md): the owner answers issues and PRs themselves; never post a comment
 - [Android data folder](decision-android-data-folder.md): saves, settings, log in a shared folder the player chooses; game/ and gen/ stay in the app
 - [German du](feedback-german-du.md): German player texts say du everywhere; Italian keeps Lei
+- [Italian game texts](project-italian.md): game files served in Italian by the runtime DOS layer when the launcher language is Italian

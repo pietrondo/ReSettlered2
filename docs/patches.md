@@ -114,3 +114,7 @@ The game's language comes from the build, or from its command line
 (`-- DT` or `-- ENG`) when `DATA/TXT/` has the texts for it. The English
 (UK) copy has both; the German and GOG ones only their own. The pages of
 ReSettlered II and the overlay have [their own language](launcher.md#languages).
+With Italian, the runtime also serves the game's own menus, messages,
+campaign letters, help, keyboard layout and credits in Italian in place
+of the copy's `DATA/TXT`, `DATA/TXT2` and `DATA/ONLINE` files; with
+German or English the game's texts stay with the copy.
